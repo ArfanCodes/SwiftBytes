@@ -8,12 +8,6 @@ Unauthorized use of this code may result in legal action under applicable copyri
 
 ---
 
-# Visit SwiftBytes 🍽️ 
-
-🔗 [Visit SwiftBytes Live](https://swiftbytes.onrender.com/)
-
----
-
 # SwiftBytes 🍽️ 
 
 A smart canteen management system built for MJCET’s shared canteen that serves six colleges. SwiftBytes enables students to skip the queue, order meals online, and enjoy a peaceful, timely dining experience.
