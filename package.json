@@ -5,25 +5,24 @@
     "watch": "tailwindcss -i ./input.css -o ./output.css --watch"
   },
   "devDependencies": {
-    "tailwindcss": "^3.4.17"
+    "tailwindcss": "^3.4.19"
   },
   "dependencies": {
-    "@aws-sdk/client-s3": "^3.842.0",
+    "@aws-sdk/client-s3": "^3.1189.0",
     "@google/generative-ai": "^0.24.1",
-    "@vonage/server-sdk": "^3.22.0",
+    "@vonage/server-sdk": "^3.32.0",
     "bcrypt": "^6.0.0",
-    "body-parser": "^2.2.0",
-    "cors": "^2.8.5",
+    "body-parser": "^2.4.0",
+    "cors": "^2.8.6",
     "crypto": "^1.0.1",
     "dotenv": "^16.6.1",
     "ejs": "^3.1.10",
-    "express": "^5.1.0",
-    "express-session": "^1.18.1",
+    "express": "^5.3.0",
+    "express-session": "^1.19.0",
     "jsonwebtoken": "^9.0.2",
-    "multer": "^2.0.1",
+    "multer": "^2.5.0",
     "multer-s3": "^3.0.1",
     "path": "^0.12.7",
-    "pg": "^8.16.3",
-    "sqlite3": "^5.1.7"
+    "pg": "^8.23.1"
   }
 }
